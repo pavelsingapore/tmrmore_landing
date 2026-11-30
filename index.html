@@ -24,9 +24,9 @@
   .btn { display:inline-block; background:var(--accent); color:#fff; padding:13px 24px; border-radius:999px; font-weight:600; text-decoration:none; }
   .btn:hover { background:var(--accent-dark); }
   .soon { display:block; margin-top:14px; font-size:15px; color:var(--muted); }
-  .phones { display:flex; gap:16px; justify-content:center; }
-  .phones img { width:46%; max-width:210px; border-radius:22px; border:1px solid #e7e1de; box-shadow:0 14px 34px rgba(60,40,30,.12); background:#fff; }
-  .phones img:last-child { margin-top:44px; }
+  .phones { display:flex; gap:16px; justify-content:center; align-items:flex-start; }
+  .phones img { flex:0 0 auto; width:min(210px, calc(50% - 8px)); aspect-ratio:9 / 20; height:auto; object-fit:cover; border-radius:22px; border:1px solid #e7e1de; box-shadow:0 14px 34px rgba(60,40,30,.12); background:#fff; }
+  
   section { padding:56px 0; }
   h2 { font-size:30px; margin:0 0 10px; }
   .sub { color:var(--muted); margin:0 0 30px; max-width:60ch; }
